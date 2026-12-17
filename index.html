@@ -211,7 +211,9 @@
      Add  wide: true  for a 16:9 video.
      ========================================================= */
   const SECTIONS = [
-    { key: "doc",   wide: true,  items: [] },
+    { key: "doc",   wide: true,  items: [
+      { src: "videos/doc-montag-shaabi.mp4", poster: "videos/doc-montag-shaabi.jpg" }
+    ]},
     { key: "reels", wide: false, items: [
       { src: "videos/reel-qurtuba.mp4", poster: "videos/reel-qurtuba.jpg" },
       { src: "videos/reel-nahda.mp4",   poster: "videos/reel-nahda.jpg" },
@@ -219,6 +221,7 @@
       { src: "videos/reel-0710-80.mp4", poster: "videos/reel-0710-80.jpg" },
       { src: "videos/reel-seq26.mp4",   poster: "videos/reel-seq26.jpg" },
       { src: "videos/reel-seq29.mp4",   poster: "videos/reel-seq29.jpg" },
+      { src: "videos/reel-sound7.mp4",  poster: "videos/reel-sound7.jpg" },
       { drive: "1Sy8j3kofQ1a-jaFO9JxiL-abuskzkoZs", poster: "videos/d01.jpg" },
       { drive: "1Ppu-ZAsr-okeCXIthU4CD-IiTR1onhJY", poster: "videos/d04.jpg" },
       { drive: "13peBlNB_-bFpIosovHa2xOEPST9Eajtb", poster: "videos/d05.jpg" },
@@ -232,7 +235,9 @@
       { drive: "1fgUWXtCefVPlxSYHCp9E6TD5mBvAC-k7", poster: "videos/d39.jpg" },
       { drive: "19WemdIFnXH1jb--byWIVCIdOppJIVpFn", poster: "videos/d41.jpg" }
     ]},
-    { key: "ads",   wide: true,  items: [] }
+    { key: "ads",   wide: false, items: [
+      { src: "videos/ad-restaurant.mp4", poster: "videos/ad-restaurant.jpg" }
+    ]}
   ];
 
   const T = {
