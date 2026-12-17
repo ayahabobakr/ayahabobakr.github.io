@@ -69,6 +69,11 @@
     .sec-head h2{font-size:clamp(22px,3vw,30px);font-weight:800}
     .sec-head p{color:var(--muted);font-size:14px}
     .count{font-family:var(--latin);color:var(--muted);font-size:14px}
+    .sec-head p.kicker{font-family:var(--latin);font-size:11px;font-weight:600;letter-spacing:.22em;margin-top:4px}
+    h3.cat{font-size:16px;font-weight:700;margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+    h3.cat:first-of-type{margin-top:6px}
+    h3.cat::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+    h3.cat small{font-family:var(--latin);font-size:12px;color:var(--muted);font-weight:600}
 
     .grid{display:grid;gap:14px}
     .grid.v{grid-template-columns:repeat(4,1fr)}
@@ -156,9 +161,9 @@
       <a class="btn btn-wa wa-link" target="_blank" rel="noopener" data-t="cta_wa"></a>
     </div>
     <div class="stats">
-      <div class="stat"><b>+5</b><span data-t="s_exp"></span></div>
+      <div class="stat"><b>+3</b><span data-t="s_exp"></span></div>
       <div class="stat"><b>+1500</b><span data-t="s_proj"></span></div>
-      <div class="stat"><b>+500M</b><span data-t="s_views"></span></div>
+      <div class="stat"><b>+200M</b><span data-t="s_views"></span></div>
       <div class="stat"><b>100%</b><span data-t="s_time"></span></div>
     </div>
   </section>
@@ -214,31 +219,33 @@
     { key: "doc",   wide: true,  items: [
       { src: "videos/doc-montag-shaabi.mp4", poster: "videos/doc-montag-shaabi.jpg" }
     ]},
+    /* Reels are grouped by  cat  (order of REEL_CATS below). */
     { key: "reels", wide: false, items: [
-      { src: "videos/reel-qurtuba.mp4", poster: "videos/reel-qurtuba.jpg" },
-      { src: "videos/reel-nahda.mp4",   poster: "videos/reel-nahda.jpg" },
-      { src: "videos/reel-0710-84.mp4", poster: "videos/reel-0710-84.jpg" },
-      { src: "videos/reel-0710-80.mp4", poster: "videos/reel-0710-80.jpg" },
-      { src: "videos/reel-seq26.mp4",   poster: "videos/reel-seq26.jpg" },
-      { src: "videos/reel-seq29.mp4",   poster: "videos/reel-seq29.jpg" },
-      { src: "videos/reel-sound7.mp4",  poster: "videos/reel-sound7.jpg" },
-      { drive: "1Sy8j3kofQ1a-jaFO9JxiL-abuskzkoZs", poster: "videos/d01.jpg" },
-      { drive: "1Ppu-ZAsr-okeCXIthU4CD-IiTR1onhJY", poster: "videos/d04.jpg" },
-      { drive: "13peBlNB_-bFpIosovHa2xOEPST9Eajtb", poster: "videos/d05.jpg" },
-      { drive: "1qXBsGHRoxwRwis5_z8k_8DJ0CNO9llx1", poster: "videos/d12.jpg" },
-      { drive: "1OSclJKj8APBi7FWUCFU8sCbf-M6bu7Jw", poster: "videos/d15.jpg" },
-      { drive: "1sfvLi-emgg6lzm3VSyKxO4bemqR3rIcx", poster: "videos/d16.jpg" },
-      { drive: "1uUtsh_z9uMQQGdb1FN-CxjBYjX59HgGz", poster: "videos/d20.jpg" },
-      { drive: "1ZT9bH6im3B1UTpsYbXOphH6r4qOytLZp", poster: "videos/d27.jpg" },
-      { drive: "1mLRBaYL2XeP1Yi7rlD6SWw3N52nPWjhx", poster: "videos/d35.jpg" },
-      { drive: "1ruU1c9swU0ZPJPvffOCOhpgNQa0G9RPt", poster: "videos/d36.jpg" },
-      { drive: "1fgUWXtCefVPlxSYHCp9E6TD5mBvAC-k7", poster: "videos/d39.jpg" },
-      { drive: "19WemdIFnXH1jb--byWIVCIdOppJIVpFn", poster: "videos/d41.jpg" }
+      { cat: "news", drive: "13peBlNB_-bFpIosovHa2xOEPST9Eajtb", poster: "videos/d05.jpg" },
+      { cat: "news", drive: "1qXBsGHRoxwRwis5_z8k_8DJ0CNO9llx1", poster: "videos/d12.jpg" },
+      { cat: "news", drive: "1OSclJKj8APBi7FWUCFU8sCbf-M6bu7Jw", poster: "videos/d15.jpg" },
+      { cat: "news", drive: "1sfvLi-emgg6lzm3VSyKxO4bemqR3rIcx", poster: "videos/d16.jpg" },
+      { cat: "news", drive: "1mLRBaYL2XeP1Yi7rlD6SWw3N52nPWjhx", poster: "videos/d35.jpg" },
+      { cat: "news", drive: "19WemdIFnXH1jb--byWIVCIdOppJIVpFn", poster: "videos/d41.jpg" },
+      { cat: "news", drive: "1ZT9bH6im3B1UTpsYbXOphH6r4qOytLZp", poster: "videos/d27.jpg" },
+      { cat: "realestate", src: "videos/reel-qurtuba.mp4", poster: "videos/reel-qurtuba.jpg" },
+      { cat: "realestate", src: "videos/reel-nahda.mp4",   poster: "videos/reel-nahda.jpg" },
+      { cat: "business", src: "videos/reel-sound7.mp4",  poster: "videos/reel-sound7.jpg" },
+      { cat: "business", src: "videos/reel-seq29.mp4",   poster: "videos/reel-seq29.jpg" },
+      { cat: "business", src: "videos/reel-seq26.mp4",   poster: "videos/reel-seq26.jpg" },
+      { cat: "business", drive: "1Sy8j3kofQ1a-jaFO9JxiL-abuskzkoZs", poster: "videos/d01.jpg" },
+      { cat: "stories", src: "videos/reel-0710-80.mp4", poster: "videos/reel-0710-80.jpg" },
+      { cat: "stories", drive: "1Ppu-ZAsr-okeCXIthU4CD-IiTR1onhJY", poster: "videos/d04.jpg" },
+      { cat: "stories", drive: "1ruU1c9swU0ZPJPvffOCOhpgNQa0G9RPt", poster: "videos/d36.jpg" },
+      { cat: "stories", src: "videos/reel-0710-84.mp4", poster: "videos/reel-0710-84.jpg" },
+      { cat: "lifestyle", drive: "1uUtsh_z9uMQQGdb1FN-CxjBYjX59HgGz", poster: "videos/d20.jpg" },
+      { cat: "lifestyle", drive: "1fgUWXtCefVPlxSYHCp9E6TD5mBvAC-k7", poster: "videos/d39.jpg" }
     ]},
     { key: "ads",   wide: false, items: [
       { src: "videos/ad-restaurant.mp4", poster: "videos/ad-restaurant.jpg" }
     ]}
   ];
+  const REEL_CATS = ["news", "realestate", "business", "stories", "lifestyle"];
 
   const T = {
     ar: {
@@ -247,7 +254,8 @@
       bio:"مونتيرة وموشن ديزاينر. أحوّل اللقطات الخام إلى قصص تشدّ المشاهد من أول ثانية لآخر ثانية — أفلام وثائقية، ريلز، وإعلانات.",
       cta_work:"شاهد الأعمال", cta_wa:"راسلني على واتساب",
       s_exp:"سنوات خبرة", s_proj:"مشروع منجز", s_views:"مشاهدة", s_time:"التزام بالمواعيد",
-      doc:"وثائقي", doc_sub:"سرد قصصي وإيقاع سينمائي",
+      doc:"وثائقي", doc_sub:"MASS COM PROJECTS",
+      c_news:"إخباري", c_realestate:"عقاري", c_business:"بيزنس وتسويق", c_stories:"لقاءات وقصص", c_lifestyle:"لايف ستايل وسفر",
       reels:"ريلز", reels_sub:"محتوى رأسي عالي الاستبقاء",
       ads:"إعلانات", ads_sub:"إعلانات تجارية للعلامات",
       soon:"أعمال جديدة قريباً",
@@ -262,7 +270,8 @@
       bio:"Video editor and motion designer. I turn raw footage into stories that hold attention from the first second to the last — documentaries, reels and ads.",
       cta_work:"View work", cta_wa:"Message on WhatsApp",
       s_exp:"Years experience", s_proj:"Projects delivered", s_views:"Views", s_time:"On-time delivery",
-      doc:"Documentary", doc_sub:"Storytelling and cinematic pacing",
+      doc:"Documentary", doc_sub:"MASS COM PROJECTS",
+      c_news:"News", c_realestate:"Real Estate", c_business:"Business & Marketing", c_stories:"Interviews & Stories", c_lifestyle:"Lifestyle & Travel",
       reels:"Reels", reels_sub:"High-retention vertical content",
       ads:"Ads", ads_sub:"Commercials for brands",
       soon:"New work coming soon",
@@ -295,18 +304,25 @@
     document.getElementById("sections").innerHTML = shown.map(s => `
       <section class="work" id="sec-${s.key}">
         <div class="sec-head">
-          <div><h2>${t[s.key]}</h2><p>${t[s.key + "_sub"]}</p></div>
+          <div><h2>${t[s.key]}</h2><p${s.key === "doc" ? ' class="kicker""' : ""}>${t[s.key + "_sub"]}</p></div>
           <span class="count">${s.items.length ? String(s.items.length).padStart(2, "0") : ""}</span>
         </div>
-        ${s.items.length ? `<div class="grid ${s.wide ? "h" : "v"}">${s.items.map((it, i) => `
-          <div class="card" ${it.wide ?? s.wide ? 'style="aspect-ratio:16/9"' : ""} data-s="${s.key}" data-i="${i}">
-            <img loading="lazy" alt="${t[s.key]} ${i + 1}" src="${thumb(it)}" ${it.drive ? `onerror="this.onerror=null;this.src='${thumbAlt(it)}'"` : ""}>
-            ${PLAY}<span class="num">${String(i + 1).padStart(2, "0")}</span>
-          </div>`).join("")}</div>` : `<div class="empty">${t.soon}</div>`}
+        ${s.key === "reels" ? REEL_CATS.map(c => {
+          const list = s.items.map((it, i) => [it, i]).filter(([it]) => it.cat === c);
+          return list.length ? `<h3 class="cat">${t["c_" + c]}<small>${list.length}</small></h3>${grid(s, t, list)}` : "";
+        }).join("") : s.items.length ? grid(s, t, s.items.map((it, i) => [it, i])) : `<div class="empty">${t.soon}</div>`}
       </section>`).join("");
     localStorage.setItem("site_lang", lang);
     spy.disconnect();
     document.querySelectorAll("section.work[id^=sec-]").forEach(s => spy.observe(s));
+  }
+
+  function grid(s, t, list) {
+    return `<div class="grid ${s.wide ? "h" : "v"}">${list.map(([it, i], n) => `
+          <div class="card" ${it.wide ?? s.wide ? 'style="aspect-ratio:16/9"' : ""} data-s="${s.key}" data-i="${i}">
+            <img loading="lazy" alt="${t[s.key]} ${i + 1}" src="${thumb(it)}" ${it.drive ? `onerror="this.onerror=null;this.src='${thumbAlt(it)}'"` : ""}>
+            ${PLAY}<span class="num">${String(n + 1).padStart(2, "0")}</span>
+          </div>`).join("")}</div>`;
   }
 
   function openVideo(secKey, i) {
